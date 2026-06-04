@@ -1,0 +1,28 @@
+# 大数据文件/目录
+chroma_db/
+backend/chroma_db/
+backend/pdf_data/
+backend/data/
+
+# Claude Code 配置
+.claude/
+
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.env
+.env.local
+venv/
+.venv/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
